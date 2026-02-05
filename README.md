@@ -3,7 +3,8 @@
 👩🏻‍💻 Software Engineer seeking full-time employment <br />
 ☁️ AWS Certified Solutions Architect - Associate and Cloud Practitioner <br />
 👩🏻‍🎓 Studied Computer Science at Georgia Tech (Georgia Institute of Technology) <br />
-💭 Currently learning about MLOps with DataTalksClub <br />
+⌨️ Building secure, reliable, and scalable systems <br />
+💭 Exploring AI Security <br />
 
 # Tech Stack
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
